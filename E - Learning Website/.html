@@ -1,119 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StudyNest</title>
-    <link rel="stylesheet" href="style 2.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub</title>
+  <link rel="stylesheet" href="iwt.css">
 </head>
 <body>
 
-    <div class="navbar">
-        <h2>StudyNest</h2>
-        <div class="links">
-            <a href="#home">Home</a>
-            <a href="#courses">Courses</a>
-            <a href="#instructors">Instructors</a>
-            <a href="#faq">FAQ</a>
-        </div>
+  <nav class="nav">
+    <a href="#home" class="logo">📚 Study Hub</a>
+    <div>
+      <a href="#subjects">Subjects</a>
+      <a href="#cards">Flashcards</a>
+      <a href="#checklist">Checklist</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-text">
+      <h1>Learn a little <span>every day</span></h1>
+      <p>Pick a subject, flip a card, tick off a task.</p>
+      <a href="#subjects" class="btn">Start studying</a>
+    </div>
+  </header>
+
+  <section id="subjects" class="section">
+    <h2>Subjects</h2>
+
+    <input type="radio" name="subject" id="t-maths" class="hide" checked>
+    <input type="radio" name="subject" id="t-science" class="hide">
+    <input type="radio" name="subject" id="t-history" class="hide">
+    <input type="radio" name="subject" id="t-computer" class="hide">
+
+    <div class="tabs">
+      <label for="t-maths">➗ Maths</label>
+      <label for="t-science">🔬 Science</label>
+      <label for="t-history">🏛️ History</label>
+      <label for="t-computer">💻 Computer</label>
     </div>
 
-    <div class="banner" id="home">
-        <div class="banner-text">
-            <h1>Learn New Skills <span>Online</span></h1>
-            <p>Simple courses for students, taught step by step.</p>
-            <a href="#courses" class="button">Explore Courses</a>
-        </div>
-        <img src="hero.svg" alt="Student with a laptop" class="hero">
+    <article class="panel p-maths">
+      <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=900&q=80" alt="Maths">
+      <div>
+        <h3>Maths</h3>
+        <p>Practise problems daily. Write every step so you can find mistakes.</p>
+        <ul><li>Algebra</li><li>Geometry</li><li>Trigonometry</li></ul>
+      </div>
+    </article>
+
+    <article class="panel p-science">
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900&q=80" alt="Science">
+      <div>
+        <h3>Science</h3>
+        <p>Draw diagrams and explain each idea in your own words.</p>
+        <ul><li>Physics: motion and force</li><li>Chemistry: atoms and reactions</li><li>Biology: cells</li></ul>
+      </div>
+    </article>
+
+    <article class="panel p-history">
+      <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=900&q=80" alt="History">
+      <div>
+        <h3>History</h3>
+        <p>Make timelines to connect events with their causes and results.</p>
+        <ul><li>Ancient civilisations</li><li>Freedom movement</li><li>World wars</li></ul>
+      </div>
+    </article>
+
+    <article class="panel p-computer">
+      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=900&q=80" alt="Computer">
+      <div>
+        <h3>Computer</h3>
+        <p>Type the code yourself, change it, and see what happens.</p>
+        <ul><li>HTML structure</li><li>CSS styling</li><li>Internet basics</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="cards" class="section">
+    <h2>Flashcards</h2>
+    <p class="hint">Click a card to flip it.</p>
+    <div class="cards">
+      <label class="card">
+        <input type="checkbox" class="hide">
+        <span class="inner">
+          <span class="face front">What is 12 × 12?</span>
+          <span class="face back">144</span>
+        </span>
+      </label>
+      <label class="card">
+        <input type="checkbox" class="hide">
+        <span class="inner">
+          <span class="face front">What is the chemical formula of water?</span>
+          <span class="face back">H₂O</span>
+        </span>
+      </label>
+      <label class="card">
+        <input type="checkbox" class="hide">
+        <span class="inner">
+          <span class="face front">In which year did India become independent?</span>
+          <span class="face back">1947</span>
+        </span>
+      </label>
+      <label class="card">
+        <input type="checkbox" class="hide">
+        <span class="inner">
+          <span class="face front">What does CSS stand for?</span>
+          <span class="face back">Cascading Style Sheets</span>
+        </span>
+      </label>
+      <label class="card">
+        <input type="checkbox" class="hide">
+        <span class="inner">
+          <span class="face front">Which part of the cell is called its powerhouse?</span>
+          <span class="face back">Mitochondria</span>
+        </span>
+      </label>
+      <label class="card">
+        <input type="checkbox" class="hide">
+        <span class="inner">
+          <span class="face front">What is the sum of the angles of a triangle?</span>
+          <span class="face back">180°</span>
+        </span>
+      </label>
     </div>
+  </section>
 
-    <div class="section" id="courses">
-        <h2>Our Courses</h2>
-        <p>Click a category to filter</p>
+  <section id="checklist" class="section">
+    <h2>Today's checklist</h2>
+    <form class="todo">
+      <label><input type="checkbox"><span>Solve 10 maths problems</span></label>
+      <label><input type="checkbox"><span>Read one science chapter</span></label>
+      <label><input type="checkbox"><span>Make a history timeline</span></label>
+      <label><input type="checkbox"><span>Practise HTML for 20 minutes</span></label>
+      <label><input type="checkbox"><span>Revise all flashcards</span></label>
 
-        <input type="radio" name="filter" id="all" checked>
-        <label for="all">All</label>
-        <input type="radio" name="filter" id="web">
-        <label for="web">Web</label>
-        <input type="radio" name="filter" id="coding">
-        <label for="coding">Coding</label>
-        <input type="radio" name="filter" id="design">
-        <label for="design">Design</label>
-        <input type="radio" name="filter" id="english">
-        <label for="english">English</label>
+      <div class="bar"><div class="fill"></div></div>
+      <p class="count"></p>
+      <p class="done">🎉 All done. Great work today!</p>
+      <button type="reset" class="btn">Reset</button>
+    </form>
+  </section>
 
-        <div class="row">
-            <div class="card web">
-                <img src="web.svg" alt="HTML and CSS">
-                <div class="info">
-                    <h3>HTML and CSS</h3>
-                    <p>Make your first web page.</p>
-                    <span>12 lessons</span>
-                </div>
-            </div>
-            <div class="card coding">
-                <img src="code.svg" alt="C Programming">
-                <div class="info">
-                    <h3>C Programming</h3>
-                    <p>Learn the basics of coding.</p>
-                    <span>15 lessons</span>
-                </div>
-            </div>
-            <div class="card design">
-                <img src="design.svg" alt="Graphic Design">
-                <div class="info">
-                    <h3>Graphic Design</h3>
-                    <p>Play with colours and shapes.</p>
-                    <span>8 lessons</span>
-                </div>
-            </div>
-            <div class="card english">
-                <img src="english.svg" alt="Spoken English">
-                <div class="info">
-                    <h3>Spoken English</h3>
-                    <p>Speak with more confidence.</p>
-                    <span>10 lessons</span>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="section purple" id="instructors">
-        <h2>Our Instructors</h2>
-        <div class="row">
-            <div class="teacher">
-                <img src="priya.svg" alt="Priya Sharma">
-                <h3>Priya Sharma</h3>
-                <p>Web Development</p>
-            </div>
-            <div class="teacher">
-                <img src="rahul.svg" alt="Rahul Verma">
-                <h3>Rahul Verma</h3>
-                <p>Programming</p>
-            </div>
-            <div class="teacher">
-                <img src="neha.svg" alt="Neha Singh">
-                <h3>Neha Singh</h3>
-                <p>English</p>
-            </div>
-        </div>
-    </div>
-
-    <div class="section" id="faq">
-        <h2>Questions</h2>
-        <details>
-            <summary>Who can join?</summary>
-            <p>Any student who wants to learn can join.</p>
-        </details>
-        <details>
-            <summary>Do I need to know coding?</summary>
-            <p>No, our courses start from the basics.</p>
-        </details>
-    </div>
-
-    <div class="footer">
-        <p>StudyNest - College Project</p>
-    </div>
-
+  <footer>Made with HTML and CSS</footer>
 </body>
 </html>
